@@ -1,0 +1,10 @@
+.wpa-req { color: #b32d2e; }
+.wpa-locked { background: #f0f6fc; border-left: 4px solid #2271b1; padding: 8px 12px; margin: 0 0 8px; }
+.wpa-hash { word-break: break-all; font-size: 11px; }
+.wpa-ok { color: #00782b; font-weight: 600; }
+.wpa-alert { color: #b32d2e; font-weight: 600; }
+.wpa-journal { margin: 0; }
+.wpa-journal li { margin: 0 0 8px; padding-bottom: 8px; border-bottom: 1px solid #f0f0f1; }
+.wpa-journal li span { color: #646970; font-size: 12px; }
+.wp-list-table .column-wpack_actes_numero { width: 7em; }
+.wp-list-table .column-wpack_actes_type, .wp-list-table .column-wpack_actes_date, .wp-list-table .column-wpack_actes_ligne, .wp-list-table .column-wpack_actes_integ { width: 10%; }
